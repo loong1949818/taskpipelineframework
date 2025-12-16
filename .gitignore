@@ -39,3 +39,38 @@
 
 # debug information files
 *.dwo
+
+# Eclipse files
+.cproject
+.project
+.settings
+
+# Build outputs
+build
+build-*
+cmake-build/
+.idea
+
+# Test data
+test_data
+
+# ctags
+tags
+
+#swp file
+*.swp
+
+# Ocr_xia
+ocr_xia
+
+#vscode settings
+.vscode/
+.env
+
+# docs
+docs/doxygen/generated/
+docs/pydoc/html/
+
+# logs
+*.log
+*.debhelper/
